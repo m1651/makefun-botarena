@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b1220;color:#e6edf7}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 22px;background:#0f1b31;border-bottom:3px solid #22d3ee;flex-wrap:wrap}
+.brand{font-size:30px;font-weight:900;letter-spacing:.5px}
+.logo{color:#22d3ee}
+.tag{font-size:14px;font-weight:600;color:#93a7c4;margin-left:10px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.btn{background:#16263f;color:#e6edf7;border:1px solid #2b4a73;border-radius:10px;padding:9px 14px;font-size:15px;font-weight:700;cursor:pointer}
+.tabs button.active,.btn.primary{background:#22d3ee;color:#06202b;border-color:#22d3ee}
+.btn.amber{background:#f59e0b;color:#2b1a00;border-color:#f59e0b}
+.btn:disabled{opacity:.45;cursor:default}
+.seedbar{display:flex;gap:28px;align-items:center;padding:10px 22px;background:#111e33;border-bottom:1px solid #22385c;flex-wrap:wrap}
+.seedbar .big{font-size:34px;font-weight:900;font-family:ui-monospace,Menlo,monospace}
+.seedbar .lbl{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#93a7c4}
+main{padding:18px 22px;max-width:1280px;margin:0 auto}
+.screen{display:none}
+.screen.active{display:block}
+.panel{background:#101d33;border:1px solid #22385c;border-radius:16px;padding:16px 18px;margin-bottom:16px}
+.controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+.controls label{display:flex;flex-direction:column;gap:5px;font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:#93a7c4;font-weight:800}
+select,input[type=text],input[type=number],textarea{background:#0b1626;color:#e6edf7;border:1px solid #2b4a73;border-radius:10px;padding:9px 11px;font-size:16px;font-weight:700}
+input[type=range]{width:100%;accent-color:#22d3ee;height:32px}
+.duelgrid{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:16px}
+.botcard{text-align:center;border-radius:16px;padding:18px;border:2px solid #22385c;background:#0e1a2e}
+.botcard.winner{border-color:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.25)}
+.botcard.loser{opacity:.72}
+.botname{font-size:28px;font-weight:900}
+.bid{font-size:74px;font-weight:900;line-height:1;margin:8px 0;font-family:ui-monospace,monospace}
+.seatA{color:#22d3ee}.seatB{color:#f472b6}
+.bar{height:16px;background:#1b2c49;border-radius:8px;overflow:hidden;margin:8px 0}
+.bar>i{display:block;height:100%;background:#22d3ee}
+.bar.pink>i{background:#f472b6}
+.score{font-size:22px;font-weight:900}
+.ordercard{text-align:center}
+.ordercard .num{font-size:15px;letter-spacing:2px;color:#93a7c4;text-transform:uppercase;font-weight:800}
+.ordercard .size{font-size:56px;font-weight:900;margin:6px 0}
+.why{background:#0b2a22;border:1px solid #14532d;border-radius:12px;padding:12px 14px;font-size:17px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:7px 9px;border-bottom:1px solid #1d3050;text-align:right}
+th{color:#93a7c4;text-transform:uppercase;font-size:11px;letter-spacing:1px}
+td:first-child,th:first-child{text-align:left}
+tr.current{background:#164e63;font-weight:800}
+tr.future{opacity:.38}
+.win{color:#34d399;font-weight:900}.loss{color:#f87171}.muted{color:#93a7c4}
+h2{margin:4px 0 12px;font-size:26px}
+h3{margin:14px 0 8px}
+pre{background:#07101f;border:1px solid #22385c;border-radius:12px;padding:14px;overflow:auto;font-size:13.5px;line-height:1.5}
+textarea{width:100%;min-height:130px;font-family:ui-monospace,monospace;font-size:12px;font-weight:400}
+.progress{height:12px;background:#1b2c49;border-radius:6px;overflow:hidden}
+.progress>i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#34d399)}
+.rules{padding:14px 22px;color:#93a7c4;font-size:13.5px;border-top:1px solid #22385c;max-width:1280px;margin:0 auto}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;background:#16263f;border:1px solid #2b4a73;font-weight:800;font-size:13px}
+.diffpos{color:#34d399;font-weight:900}.diffneg{color:#f87171;font-weight:900}
+@media(max-width:900px){.duelgrid{grid-template-columns:1fr}.seedbar .big{font-size:24px}}
